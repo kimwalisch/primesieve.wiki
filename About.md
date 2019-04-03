@@ -1,5 +1,3 @@
-# Introduction
-
 primesieve is a program and [C/C++ library](https://github.com/kimwalisch/primesieve#c-api)
 that generates primes using a highly optimized
 [sieve of Eratosthenes](https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes)
