@@ -85,7 +85,7 @@ After having generated the sieving primes we can proceed with the
 actual prime sieving. We start crossing off the multiples of the first
 sieving prime 3 until we reach a multiple of 3 ≥ ```segment_size```,
 when this happens we calculate the index of that multiple in the next
-segment using ```multiple - segment_size``` and store it in the
+segment using (multiple&nbsp;-&nbsp;segment_size) and store it in the
 multiples array. We then cross off the multiples of the other sieving
 primes using the same procedure.
 
