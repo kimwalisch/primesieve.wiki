@@ -35,7 +35,7 @@ fast open source prime sieve implementations.
  * J. Sorenson, <a href="https://research.cs.wisc.edu/techreports/1991/TR1028.pdf">"An analysis of two prime number sieves"</a>, June 1991.
  * J. Sorenson and I. Parberry, <a href="https://larc.unt.edu/ian/pubs/sieve.pdf">"Two Fast Parallel Prime Number Sieves"</a>, 1994.
  * J. Sorenson, <a href="https://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.43.9487">"Trading Time for Space in Prime Number Sieves"</a>, 1998.
- * Jörg Richstein, <a href="https://geb.uni-giessen.de/geb/volltexte/1999/73/pdf/RichsteinJoerg-1999-08-06.pdf">"Segmentierung und Optimierung von Algorithmen zu Problemen aus der Zahlentheorie"</a>, 1999.
- * P. Sebah and X. Gourdon, <a href="http://numbers.computation.free.fr/Constants/Primes/twin.pdf">"Counting Twin Primes and estimation of Brun's Constant up to 10^16"</a>, 2002.
+ * Jörg Richstein, <a href="https://geb.uni-giessen.de/geb/volltexte/1999/73/pdf/RichsteinJoerg-1999-08-06.pdf">"Segmentierung und Optimierung von Algorithmen <br/>zu Problemen aus der Zahlentheorie"</a>, 1999.
+ * P. Sebah and X. Gourdon, <a href="http://numbers.computation.free.fr/Constants/Primes/twin.pdf">"Counting Twin Primes and estimation of <br/>Brun's Constant up to 10^16"</a>, 2002.
  * Tomás Oliveira e Silva, <a href="http://www.ieeta.pt/%7Etos/software/prime_sieve.html">"Fast implementation of the segmented sieve of Eratosthenes"</a>, 2002.
  * A. Járai and E. Vatai, <a href="http://www.acta.sapientia.ro/acta-info/C3-2/info32-5.pdf">"Cache optimized linear sieve"</a>, 2011. 
