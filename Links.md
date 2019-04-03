@@ -13,23 +13,21 @@ fast open source prime sieve implementations.
  * <a href="https://en.wikipedia.org/wiki/Wheel_factorization">Wikipedia: Wheel factorization</a>
  * <a href="https://www.haskell.org/haskellwiki/Prime_numbers">HaskellWiki: Prime numbers</a>, an analysis of many different prime number sieves.
 
-
 # Fast sieve of Eratosthenes implementations
 
- * <a href="https://www.atarimagazines.com/v7n7/SuperSieve.html">Super Sieve (1988)</a>, fast sieve of Eratosthenes prime number finder for 8-bit Atari computers.
- * <a href="http://www.qsl.net/w2gl/blackkey.html">The Black Key Sieve (1993)</a>, fastest sieve of Eratosthenes program from 1993 to 1998.
- * <a href="https://wwwhomes.uni-bielefeld.de/achim/prime_sieve.html">The Art of Prime Sieving (1998)</a>, Achim Flammenkamp's segmented sieve of Eratosthenes implementation in C.
- * <a href="https://cr.yp.to/primegen.html">primegen (1999)</a>, D. J. Bernstein's fast sieve of Atkin implementation in C.
- * <a href="http://sweet.ua.pt/tos/software/prime_sieve.html">Fast implementation of the segmented sieve of Eratosthenes (2002)</a>, by Tomás Oliveira e Silva.
- * <a href="http://primzahlen.de/referenten/Kim_Walisch/index2.htm">ecprime (2002)</a>, the author's older segmented sieve of Eratosthenes implementation in C++.
- * <a href="https://sites.google.com/site/bbuhrow/">YAFU (2008)</a>, by Ben Buhrow, contains a multi-threaded segmented sieve of Eratosthenes written in C.
- * <a href="https://github.com/kimwalisch/primesieve">primesieve (2010)</a>, the author's multi-threaded segmented sieve of Eratosthenes implementation in C++.
- * <a href="https://github.com/ktprime/ktprime">ktprime (2012)</a>, by Huang YuanBing, fastest open source prime k-tuplet sieve in C/C++.
- * <a href="https://github.com/danaj/Math-Prime-Util">Math-Prime-Util (2012)</a>, by Dana Jacobsen, Perl number theory library with optimized C sieve.
- * <a href="https://github.com/tverniquet/hprime">hprime (2015)</a>, by Tristan Verniquet, highly optimized C code, extremely fast ≤ 10^9.
- * <a href="https://sites.google.com/site/bbuhrow/home/cuda-sieve-of-eratosthenes">CUDA Sieve of Eratosthenes (2012)</a>, Ben Buhrow's segmented sieve of Eratosthenes implementation for GPUs.
- * <a href="https://github.com/curtisseizert/CUDASieve">CUDA Sieve of Eratosthenes (2016)</a>, Curtis Seizert's sieve of Eratosthenes implementation for GPUs.
-
+ * <a href="https://www.atarimagazines.com/v7n7/SuperSieve.html">Super Sieve (1988)</a>, <br/>fast sieve of Eratosthenes prime number finder for 8-bit Atari computers.
+ * <a href="http://www.qsl.net/w2gl/blackkey.html">The Black Key Sieve (1993)</a>, <br/>fastest sieve of Eratosthenes program from 1993 to 1998.
+ * <a href="https://wwwhomes.uni-bielefeld.de/achim/prime_sieve.html">The Art of Prime Sieving (1998)</a>, <br/>Achim Flammenkamp's segmented sieve of Eratosthenes implementation in C.
+ * <a href="https://cr.yp.to/primegen.html">primegen (1999)</a>, <br/>D. J. Bernstein's fast sieve of Atkin implementation in C.
+ * <a href="http://sweet.ua.pt/tos/software/prime_sieve.html">Fast implementation of the segmented sieve of Eratosthenes (2002)</a>, <br/>by Tomás Oliveira e Silva.
+ * <a href="http://primzahlen.de/referenten/Kim_Walisch/index2.htm">ecprime (2002)</a>, <br/>the author's older segmented sieve of Eratosthenes implementation in C++.
+ * <a href="https://sites.google.com/site/bbuhrow/">YAFU (2008)</a>, <br/>by Ben Buhrow, contains a multi-threaded segmented sieve of Eratosthenes written in C.
+ * <a href="https://github.com/kimwalisch/primesieve">primesieve (2010)</a>, <br/>the author's multi-threaded segmented sieve of Eratosthenes implementation in C++.
+ * <a href="https://github.com/ktprime/ktprime">ktprime (2012)</a>, <br/>by Huang YuanBing, fastest open source prime k-tuplet sieve in C/C++.
+ * <a href="https://github.com/danaj/Math-Prime-Util">Math-Prime-Util (2012)</a>, <br/>by Dana Jacobsen, Perl number theory library with optimized C sieve.
+ * <a href="https://github.com/tverniquet/hprime">hprime (2015)</a>, <br/>by Tristan Verniquet, highly optimized C code, extremely fast ≤ 10^9.
+ * <a href="https://sites.google.com/site/bbuhrow/home/cuda-sieve-of-eratosthenes">CUDA Sieve of Eratosthenes (2012)</a>, <br/>Ben Buhrow's segmented sieve of Eratosthenes implementation for GPUs.
+ * <a href="https://github.com/curtisseizert/CUDASieve">CUDA Sieve of Eratosthenes (2016)</a>, <br/>Curtis Seizert's sieve of Eratosthenes implementation for GPUs.
 
 # Papers about the sieve of Eratosthenes
 
