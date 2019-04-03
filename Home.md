@@ -23,15 +23,15 @@ author's older [ecprime](http://primzahlen.de/referenten/Kim_Walisch/index2.htm)
     <td><b>Prime Count</b></td>
     <td>
         <b>Intel Core i7-6700</b><br/>
-        <b><sup>(4 x 3.4 GHz, 256 KiB L2 cache)</sup></b>
+        <b><sup>(4 x 3.4 GHz, 256 KiB L2)</sup></b>
     </td>
     <td>
       <b>AMD Ryzen 7 1700</b><br/>
-      <b><sup>(8 x 3.0 GHz, 512 KiB L2 cache)</sup></b>
+      <b><sup>(8 x 3.0 GHz, 512 KiB L2)</sup></b>
     </td>
     <td>
       <b>IBM POWER8</b><br/>
-      <b><sup>(22 x 3.0 GHz, 512 KiB L2 cache)</sup></b>
+      <b><sup>(22 x 3.0 GHz, 512 KiB L2)</sup></b>
     </td>
 </tr>
 <tr align="right">
