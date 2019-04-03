@@ -15,7 +15,7 @@ Core i7-6700 3.4 GHz CPU.
 
 # Initialization
 
-We set the size of the sieve array named segment_size to be the
+We set the size of the sieve array named ```segment_size``` to be the
 same size as the CPU's L1 data cache size per core e.g. 32768 bytes.
 The segment size must not be smaller than the square root of the
 sieving limit otherwise the run-time complexity of the algorithm
@@ -83,9 +83,9 @@ for (; s * s <= high; s += 2)
 
 After having generated the sieving primes we can proceed with the
 actual prime sieving. We start crossing off the multiples of the first
-sieving prime 3 until we reach a multiple of 3 ≥ segment_size, when
-this happens we calculate the index of that multiple in the next
-segment using (multiple&nbsp;-&nbsp;segment_size) and store it in the
+sieving prime 3 until we reach a multiple of 3 ≥ ```segment_size```,
+when this happens we calculate the index of that multiple in the next
+segment using ```multiple - segment_size``` and store it in the
 multiples array. We then cross off the multiples of the other sieving
 primes using the same procedure.
 
@@ -100,7 +100,7 @@ for (std::size_t i = 0; i < primes.size(); i++)
 }
 ```
 
-# Identify the primes
+# Identifying the primes
 
 Once we have crossed off the multiples of all sieving primes in the
 current segment we iterate over the sieve array and count (or print)
@@ -240,7 +240,7 @@ This loop is very similar to the segmented byte sieving loop. But
 here when we cross off a multiple we unset the corresponding bit instead
 of setting the corresponding byte to false. We divide the multiple by
 16 (right shift by 4) to find the corresponding byte and we use the
-unset_bit lookup table to mask off the bit corresponding to the
+```unset_bit``` lookup table to mask off the bit corresponding to the
 multiple in the sieve array.
 
 ```C++
