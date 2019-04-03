@@ -100,7 +100,7 @@ for (std::size_t i = 0; i < primes.size(); i++)
 }
 ```
 
-# Identifying the primes
+# Identify the primes
 
 Once we have crossed off the multiples of all sieving primes in the
 current segment we iterate over the sieve array and count (or print)
