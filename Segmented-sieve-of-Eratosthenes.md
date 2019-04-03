@@ -315,11 +315,11 @@ L1 cache up to ~&nbsp;10^11.4 and into the CPU's L2 cache up to
     </b></td>
     <td><b>
       Segmented byte sieve<br/>
-      <sup>Intel Core i7-6700, 3.4GHz, 32 KiB L1 cache</sup>
+      <sup>Intel Core i7-6700, 32 KiB L1 cache</sup>
     </b></td>
     <td><b>
       Segmented bit sieve<br/>
-      <sup>Intel Core i7-6700, 3.4GHz, 32 KiB L1 cache</sup>
+      <sup>Intel Core i7-6700, 32 KiB L1 cache</sup>
     </b></td>
 </tr>
 <tr align="right">
