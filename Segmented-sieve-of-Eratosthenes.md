@@ -305,7 +305,7 @@ sieving limits. Actually the bit sieving array will fit into the CPU's
 L1 cache up to ~&nbsp;10^11.4 and into the CPU's L2 cache up to
 ~&nbsp;10^13.8.
 
-# Timings
+# Benchmarks
 
 <table>
 <tr align="center">
