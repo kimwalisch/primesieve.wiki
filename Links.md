@@ -6,7 +6,7 @@ fast open source prime sieve implementations.
 
 # General links
 
- * <a href="segmented_sieve.html">Segmented sieve of Eratosthenes</a>, by Kim Walisch
+ * <a href="https://github.com/kimwalisch/primesieve/wiki/Segmented-sieve-of-Eratosthenes">Segmented sieve of Eratosthenes</a>, by Kim Walisch
  * <a href="https://www.geeksforgeeks.org/segmented-sieve">Segmented sieve</a>, by GeeksForGeeks
  * <a href="http://ntheory.org/sieves/benchmarks.html">Prime Sieve Benchmarks</a>, by Dana Jacobsen
  * <a href="https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes">Wikipedia: Sieve of Eratosthenes</a>
