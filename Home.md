@@ -21,21 +21,16 @@ author's older [ecprime](http://primzahlen.de/referenten/Kim_Walisch/index2.htm)
     <td><b>Prime Count</b></td>
     <td>
         <b>Intel Core i7-6700</b><br/>
-        <b><sup>(4 x 3.4 GHz, 256 KiB L2)</sup></b>
+        <b><sup>(4 x 3.4 GHz, 256 KiB L2 cache)</sup></b>
     </td>
     <td>
       <b>AMD Ryzen 7 1700</b><br/>
-      <b><sup>(8 x 3.0 GHz, 512 KiB L2)</sup></b>
-    </td>
-    <td>
-      <b>IBM POWER8</b><br/>
-      <b><sup>(22 x 3.0 GHz, 512 KiB L2)</sup></b>
+      <b><sup>(8 x 3.0 GHz, 512 KiB L2 cache)</sup></b>
     </td>
 </tr>
 <tr align="right">
     <td>10<sup>8</sup></td>
     <td>5,761,455</td>
-    <td>0.01s</td>
     <td>0.01s</td>
     <td>0.01s</td>
 </tr>
@@ -44,42 +39,36 @@ author's older [ecprime](http://primzahlen.de/referenten/Kim_Walisch/index2.htm)
     <td>50,847,534</td>
     <td>0.04s</td>
     <td>0.03s</td>
-    <td>0.07s</td>
 </tr>
 <tr align="right">
     <td>2<sup>32</sup></td>
     <td>203,280,221</td>
     <td>0.17s</td>
     <td>0.11s</td>
-    <td>0.15s</td>
   </tr>
 <tr align="right">
 <td>10<sup>10</sup></td>
     <td>455,052,511</td>
     <td>0.40s</td>
     <td>0.27s</td>
-    <td>0.24s</td>
 </tr>
 <tr align="right">
     <td>10<sup>11</sup></td>
     <td>4,118,054,813</td>
     <td>4.56s</td>
     <td>3.00s</td>
-    <td>1.72s</td>
 </tr>
 <tr align="right">
     <td>10<sup>12</sup></td>
     <td>37,607,912,018</td>
     <td>55.14s</td>
     <td>35.20s</td>
-    <td>19.34s</td>
 </tr>
 <tr align="right">
     <td>10<sup>13</sup></td>
     <td>346,065,536,839</td>
     <td>672.24s</td>
     <td>413.91s</td>
-    <td>225.92s</td>
 </tr>
 </table>
 
