@@ -13,7 +13,7 @@ author's older [ecprime](http://primzahlen.de/referenten/Kim_Walisch/index2.htm)
 [primegen](https://cr.yp.to/primegen.html) the fastest
 [sieve of Atkin](https://en.wikipedia.org/wiki/Sieve_of_Atkin) implementation on the web.
 
-![primesive Windows app](https://raw.github.com/kimwalisch/primesieve/gh-pages/screenshots/primesieve74_win10.png)
+![primesive Windows app](https://github.com/kimwalisch/primesieve/blob/gh-pages/screenshots/primesieve74_win10.png)
 
 # Benchmarks
 
