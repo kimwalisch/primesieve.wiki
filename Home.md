@@ -85,7 +85,7 @@ benchmark below was run on a system with 8 physical CPU cores, at each
 start offset the primes inside an interval of size 10^11
 were counted using different numbers of threads.
 
-<img src="https://kimwalisch.github.io/primesieve/images/primesieve_cpu_scaling.png" alt="primesieve CPU scaling"/>
+<img src="https://kimwalisch.github.io/primesieve/screenshots/primesieve_cpu_scaling.png" alt="primesieve CPU scaling"/>
 
 # Algorithms
 
