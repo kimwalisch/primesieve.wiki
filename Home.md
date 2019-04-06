@@ -1,1 +1,3 @@
-primesieve is a fast C/C++ prime number generator, see https://github.com/kimwalisch/primesieve for more information.
+primesieve is a fast C/C++ prime number generator.
+
+**Homepage:** https://github.com/kimwalisch/primesieve
