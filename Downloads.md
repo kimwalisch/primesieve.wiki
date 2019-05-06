@@ -5,8 +5,7 @@ primesieve binaries available, a GUI version and a command-line version.
 If you find a bug, please report it on the
 [issue tracker](https://github.com/kimwalisch/primesieve/issues).
 
-Old primesieve releases:
-<a href="https://github.com/kimwalisch/primesieve/releases">https://github.com/kimwalisch/primesieve/releases</a>
+Release history: https://github.com/kimwalisch/primesieve/releases
 
 # Source code
 
