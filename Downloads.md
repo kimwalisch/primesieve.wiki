@@ -19,7 +19,7 @@ Old primesieve releases:
  * <a href="https://github.com/kimwalisch/primesieve/releases/download/v7.4/primesieve-7.4-linux-x64.tar.xz">primesieve-7.4-linux-x64.tar.xz</a>, 4.5 MB
  * <a href="https://github.com/kimwalisch/primesieve/releases/download/v5.5.0/primesieve-5.5.0-macOS-x64.zip">primesieve-5.5.0-macOS-x64.zip</a>, 8.4 MB
 
-# 64-bit console binaries
+# 64-bit command-line binaries
 
  * <a href="https://github.com/kimwalisch/primesieve/releases/download/v7.4/primesieve-7.4-win64-console.zip">primesieve-7.4-win64-console.zip</a>, 280 KB
  * <a href="https://github.com/kimwalisch/primesieve/releases/download/v7.4/primesieve-7.4-linux-x64-console.tar.xz">primesieve-7.4-linux-x64-console.tar.xz</a>, 731 KB
