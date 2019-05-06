@@ -2,8 +2,8 @@ The latest primesieve version is 7.4 released on the 10th February 2019,
 see the <a href="https://github.com/kimwalisch/primesieve/releases">ChangeLog</a>
 for what's new. For each supported operating system there are two
 primesieve binaries available, a GUI version and a command-line version.
-Please report any bugs to the
-<a href="mailto:kim.walisch@gmail.com">author</a>.
+If you find a bug, please report it on the
+[issue tracker](https://github.com/kimwalisch/primesieve/issues).
 
 Old primesieve releases:
 <a href="https://github.com/kimwalisch/primesieve/releases">https://github.com/kimwalisch/primesieve/releases</a>
