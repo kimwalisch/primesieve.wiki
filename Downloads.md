@@ -1,4 +1,4 @@
-primesieve 7.4 was released on the 10th February 2019,
+primesieve 7.5 was released on the 27th December 2019,
 see the [ChangeLog](https://github.com/kimwalisch/primesieve/releases)
 for what's new. For each supported operating system there are two
 primesieve binaries available, a GUI version and a command-line version.
