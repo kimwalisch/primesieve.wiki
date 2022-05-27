@@ -22,6 +22,38 @@ Below are the ABI changes of the ```primesieve_iterator``` struct (header: ```pr
  } primesieve_iterator;
 ```
 
+If you want your code to support both libprimesieve-7.x and libprimesieve-8.x you can use something like this:
+
+```C
+#include <primesieve.h>
+
+#if PRIMESIEVE_VERSION_MAJOR >= 8
+    typedef struct
+    {
+        size_t i;
+        size_t last_idx;
+        uint64_t start;
+        uint64_t stop_hint;
+        uint64_t* primes;
+        void* memory;
+        int is_error;
+    } primesieve_iterator; 
+#else
+    typedef struct
+    {
+        size_t i;
+        size_t last_idx;
+        uint64_t start;
+        uint64_t stop;
+        uint64_t stop_hint;
+        uint64_t dist;
+        uint64_t* primes;
+        void* vector;
+        void* primeGenerator;
+        int is_error;
+    } primesieve_iterator;
+#endif
+```
 
 # C++ ABI changes
 
