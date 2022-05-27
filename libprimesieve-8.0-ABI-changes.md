@@ -1,5 +1,3 @@
-# libprimesieve-8.0 ABI changes
-
 There has been a minor change in the ABI (Application binary interface) of libprimesieve-8.0 compared to libprimesieve-7.x. This ABI break was necessary to fix undefined behavior present in libprimesieve-7.x (in ```primesieve::iterator```). The API remains backwards compatible. If your program uses libprimesieve, simply recompiling your program against the latest libprimesieve-8.0 should be enough. If on the other hand you have written libprimesieve bindings for another programming language you will need to migrate your code to the new ABI.
 
 # C ABI changes
