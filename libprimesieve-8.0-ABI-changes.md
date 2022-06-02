@@ -101,6 +101,10 @@ been modified to allow vector types other than `std::vector`. The API of the `pr
 functions (and of `primesieve.hpp`) is still backwards compatible to libprimesieve-7.x.
 
 ```diff
+--- a/include/primesieve.hpp
++++ b/include/primesieve.hpp
+@@ -13,50 +13,63 @@
+
  /// Store the primes <= stop in the primes vector.
 -template <typename T>
 -inline void generate_primes(uint64_t stop, std::vector<T>* primes)
