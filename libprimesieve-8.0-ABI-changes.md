@@ -95,3 +95,49 @@ Below are the ABI changes of the ```primesieve::iterator``` struct (header: ```p
 +  void* memory_;
  };
 ```
+
+The signatures of the `primesieve::generate_primes()` functions from the `primesieve.hpp` header have also
+been modified to allow vector types other than `std::vector`. The API of the `primesieve::generate_primes()`
+functions (and of `primesieve.hpp`) is still backwards compatible to libprimesieve-7.x.
+
+```diff
+ /// Store the primes <= stop in the primes vector.
+-template <typename T>
+-inline void generate_primes(uint64_t stop, std::vector<T>* primes)
++template <typename vect>
++inline void generate_primes(uint64_t stop, vect* primes)
+ {
+   if (primes)
+     store_primes(0, stop, *primes);
+ }
+
+ /// Store the primes within the interval [start, stop] in the primes vector.
+-template <typename T>
+-inline void generate_primes(uint64_t start, uint64_t stop, std::vector<T>* primes)
++template <typename vect>
++inline void generate_primes(uint64_t start, uint64_t stop, vect* primes)
+ {
+   if (primes)
+     store_primes(start, stop, *primes);
+ }
+ 
+ /// Store the first n primes in the primes vector.
+-template <typename T>
+-inline void generate_n_primes(uint64_t n, std::vector<T>* primes)
++template <typename vect>
++inline void generate_n_primes(uint64_t n, vect* primes)
+ {
+   if (primes)
+     store_n_primes(n, 0, *primes);
+ }
+ 
+ /// Store the first n primes >= start in the primes vector.
+-template <typename T>
+-inline void generate_n_primes(uint64_t n, uint64_t start, std::vector<T>* primes)
++template <typename vect>
++inline void generate_n_primes(uint64_t n, uint64_t start, vect* primes)
+ {
+   if (primes)
+     store_n_primes(n, start, *primes);
+ }
+```
