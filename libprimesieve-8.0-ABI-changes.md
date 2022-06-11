@@ -78,11 +78,23 @@ Below are the ABI changes of the ```primesieve::iterator``` struct (header: ```p
 -  void skipto(uint64_t start, uint64_t stop_hint = get_max_stop());
 
 +  void clear() noexcept;
- 
+
+   /// Get the next prime.
+   /// Returns UINT64_MAX if next prime > 2^64.
+   ///
+   uint64_t next_prime()
+   {
+-    if (i_++ == last_idx_)
++    if (++i_ >= size_)
+       generate_next_primes();
+     return primes_[i_];
+   }
+
 @@ -83,17 +94,12 @@ public:
 -private:
    std::size_t i_;
-   std::size_t last_idx_;
+-  std::size_t last_idx_;
++  std::size_t size_;
 -  std::vector<uint64_t> primes_;
    uint64_t start_;
 -  uint64_t stop_;
