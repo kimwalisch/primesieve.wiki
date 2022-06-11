@@ -9,7 +9,8 @@ Below are the ABI changes of the ```primesieve_iterator``` struct (header: ```pr
 +++ b/include/primesieve/iterator.h
 @@ -39,12 +39,9 @@ typedef struct
    size_t i;
-   size_t last_idx;
+-  size_t last_idx;
++  size_t size;
    uint64_t start;
 -  uint64_t stop;
    uint64_t stop_hint;
@@ -20,6 +21,14 @@ Below are the ABI changes of the ```primesieve_iterator``` struct (header: ```pr
 +  void* memory;
    int is_error;
  } primesieve_iterator;
+
+ static inline uint64_t primesieve_next_prime(primesieve_iterator* it)
+ {
+-  if (it->i++ == it->last_idx)
++  if (++(it->i) >= it->size)
+     primesieve_generate_next_primes(it);
+   return it->primes[it->i];
+ }
 ```
 
 If you want your code to support both libprimesieve-7.x and libprimesieve-8.x you can use something like this:
