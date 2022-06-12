@@ -2,7 +2,7 @@ There have been a few changes in the ABI (Application binary interface) of libpr
 
 # C ABI changes
 
-Below are the ABI changes of the ```primesieve_iterator``` struct (header: [```primesieve/include/iterator.h```](https://github.com/kimwalisch/primesieve/blob/master/include/primesieve/iterator.h)) compared to libprimesieve-7.x. Pay attention to the ```prev_prime()``` function, its decrementing has subtly changed in a non backwards compatible way.
+Below are the ABI changes of the ```primesieve_iterator``` struct (header: [```primesieve/include/iterator.h```](https://github.com/kimwalisch/primesieve/blob/master/include/primesieve/iterator.h)) compared to libprimesieve-7.x. Pay attention to the ```primesieve_prev_prime()``` function, its decrementing has subtly changed in a non backwards compatible way.
 
 ```diff
 --- a/include/primesieve/iterator.h
