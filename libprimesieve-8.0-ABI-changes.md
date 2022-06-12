@@ -149,7 +149,7 @@ Below are the ABI changes of the ```primesieve::iterator``` struct (header: [```
 
 The signatures of the `primesieve::generate_primes()` functions from the `primesieve.hpp` header have also
 been modified to allow vector types other than `std::vector`. The API of the `primesieve::generate_primes()`
-functions (and of `primesieve.hpp`) is still backwards compatible to libprimesieve-7.x.
+functions (and of [```primesieve.hpp```](https://github.com/kimwalisch/primesieve/blob/master/include/primesieve.hpp)) is still backwards compatible to libprimesieve-7.x.
 
 ```diff
 --- a/include/primesieve.hpp
