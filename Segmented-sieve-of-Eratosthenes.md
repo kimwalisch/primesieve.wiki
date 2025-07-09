@@ -1,9 +1,7 @@
 This page contains a step by step explanation of a simple but fast
 C++ implementation of the segmented sieve of Eratosthenes that
-generates the primes below n using
-<img src="https://kimwalisch.github.io/primesieve/images/Onloglogn.svg" alt="O(n log log n)" height="20" align="absmiddle"/>
-operations and
-<img src="https://kimwalisch.github.io/primesieve/images/Osqrtn.svg" alt="O(sqrt(n))" height="20" align="absmiddle"/>
+generates the primes below n using $O(n\ \log\ \log\ n)$
+operations and $O(\sqrt{n})$
 space. It runs significantly faster than a
 <a href="https://en.wikipedia.org/wiki/Sieve_of_Eratosthenes#Algorithm_and_variants">traditional
 sieve of Eratosthenes implementation</a> due to its more efficient
